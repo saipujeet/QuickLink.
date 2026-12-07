@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(196, 122, 44, 0.16), transparent 28rem),
+    #efe6d6;
+  color: #1f1a14;
+}
+
+#root {
+  min-height: 100svh;
+}
